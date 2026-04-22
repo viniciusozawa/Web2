@@ -1,0 +1,54 @@
+
+:root{
+    --verde: rgb(141,191,65);
+    --cinza: rgb(49,53,61);
+    --branco: rgb(255,255,255);
+
+}
+
+.navbar{
+    background-color: var(--verde);
+
+}
+
+.navbar a{
+    text-transform: uppercase;
+    font-weight: 500;
+    
+}
+
+.navbar-toggler{
+    border: none;
+    font-size: 1.3rem;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.dropdown-menu{
+    background-color: var(--verde);
+    border: none;
+}
+
+.dropdown-item:hover{
+    background-color: var(--cinza);
+    color: var(--branco);
+}
+
+.boasvindas{
+    background-image: url(../../imagens/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-shadow: 1px 1px 2px var(--branco);
+    margin-left: -0.75rem;
+    margin-right: -0.75rem;
+
+}
+
+.service{
+    border-top: 0.5rem solid var(--cinza);
+    border-bottom: 0.5rem solid var(--cinza);
+    background-color: rgb(224, 224, 224);
+}
